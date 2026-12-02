@@ -518,7 +518,7 @@ select.num{appearance:none;background-image:linear-gradient(45deg,transparent 50
             <button class="btn locked pro-target" id="btnPdf" type="button">Print PDF <span class="lock">🔒</span></button>
             <button class="btn locked pro-target" id="btnKit" type="button">Listing kit <span class="lock">🔒</span></button>
           </div>
-          <p class="sub" id="exportNote">PRO ($19, one time) adds the print-ready PDF chart and the Etsy listing kit.</p>
+          <p class="sub" id="exportNote">PRO ($19, one time) adds the print-ready PDF chart and the listing image kit.</p>
         </div>
       </section>
 
@@ -550,7 +550,7 @@ select.num{appearance:none;background-image:linear-gradient(45deg,transparent 50
 
         <div class="empty-state" id="emptyState">
           <div class="hero">
-            <span class="kicker">For Etsy cross-stitch sellers</span>
+            <span class="kicker">For craft &amp; pattern creators</span>
             <h2>Turn a photo into a stitch chart<br>you can actually stitch</h2>
             <p>Real DMC thread matching, confetti cleanup and a print-ready PDF — all computed in this browser tab. No upload, no AI, no server.</p>
           </div>
@@ -633,7 +633,7 @@ select.num{appearance:none;background-image:linear-gradient(45deg,transparent 50
     <ul>
       <li>Charts up to <b>200 × 200</b> stitches and <b>48</b> DMC colors</li>
       <li><b>Print-ready PDF</b>: cover, DMC thread shopping list, overview map, 40 × 40 zone pages with 2-stitch overlap</li>
-      <li><b>Etsy listing kit</b>: two 2000 px PNG images</li>
+      <li><b>Listing image kit</b>: two 2000 px PNG images</li>
       <li>Watermark-free PNG export</li>
     </ul>
     <a class="btn pro block" id="buyLink" href="https://gumroad.com" target="_blank" rel="noopener noreferrer">Buy on Gumroad · $19</a>
@@ -3271,14 +3271,14 @@ function updatePlanUI() {
     $('#btnUnlockTop').disabled = true;
     $('#btnUnlockTop').classList.remove('primary');
     $('#btnUnlockTop').classList.add('pro');
-    $('#exportNote').textContent = 'PRO is active. PDF: cover, thread list, overview map, 40 × 40 sheets. For Etsy, put a real stitched photo first — these two images are supporting shots.';
+    $('#exportNote').textContent = 'PRO is active. PDF: cover, thread list, overview map, 40 × 40 sheets. Put a real stitched photo first — these two images are supporting shots.';
   } else {
     badge.textContent = 'Free';
     badge.className = 'badge free';
     $('#btnUnlockTop').textContent = 'Unlock PRO · $19';
     $('#btnUnlockTop').disabled = false;
     $('#btnUnlockTop').classList.add('primary');
-    $('#exportNote').textContent = 'PRO ($19, one time) adds the print-ready PDF chart and the Etsy listing kit.';
+    $('#exportNote').textContent = 'PRO ($19, one time) adds the print-ready PDF chart and the listing image kit.';
   }
   var mx = maxGrid(), mc = maxColors();
   $('#kMax').textContent = mc;
